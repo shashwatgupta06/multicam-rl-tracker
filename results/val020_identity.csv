@@ -1,0 +1,10 @@
+tracker,seconds_an_id_lasts,id_switches_per_object_minute,ids_per_real_object
+Detector native ids,2.4,18.3,55.4
+Hand-built Kalman tracker,4.0,10.9,16.6
+Stage 1 supervised (imitation),5.9,7.2,12.7
+DAgger,2.0,20.8,20.8
+"RL, per-choice reward, from stage 1",7.5,5.5,20.2
+"RL, per-frame score, from scratch",0.2,166.5,29.4
+"RL, per-frame score, from stage 1 (final)",8.0,5.3,10.8
+RL final + start/end/hide actions,5.8,7.1,19.7
+"RL, one reward per clip, from stage 1",5.5,7.8,13.4

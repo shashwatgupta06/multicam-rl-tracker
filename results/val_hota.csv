@@ -1,0 +1,11 @@
+tracker,020_HOTA,020_DetA,020_AssA,021_HOTA,021_DetA,021_AssA,022_HOTA,022_DetA,022_AssA,weighted_HOTA
+Detector native ids,38.39,48.79,33.82,5.37,10.23,3.35,13.51,28.01,6.7,21.27
+Hand-built Kalman tracker,40.86,48.58,36.68,6.03,10.0,4.11,13.03,26.96,6.45,22.68
+Stage 1 supervised (imitation),40.31,48.62,35.34,6.7,10.04,4.85,14.03,27.19,7.4,22.81
+DAgger,43.08,48.24,40.42,5.62,8.8,3.81,13.64,26.18,7.26,23.56
+"RL, per-choice reward, from stage 1",42.66,48.63,39.84,6.22,9.9,4.27,13.72,27.14,7.09,23.65
+"RL, per-frame score, from scratch",26.7,30.09,27.25,6.16,8.73,4.72,11.72,22.04,6.37,16.08
+"RL, per-frame score, from stage 1 (final)",44.99,48.7,43.43,7.01,10.07,5.28,14.29,27.26,7.64,25.14
+RL final + start/end/hide actions,41.93,47.36,38.96,5.97,9.54,4.02,14.57,27.59,7.84,23.26
+"RL, one reward per clip, from stage 1",40.18,48.6,35.17,6.59,10.03,4.73,13.8,27.19,7.16,22.68
+SparseQID ID decoder (replayed),45.31,48.83,44.03,6.84,10.17,5.0,12.27,27.71,5.57,25.06
