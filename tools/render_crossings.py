@@ -330,7 +330,7 @@ def main():
                     rx0, ry0 = int(max(bx0 - 16, 6)) + off, int(max(by0 - 16, 84))
                     rx1, ry1 = int(min(bx1 + 16, PW - 6)) + off, int(min(by1 + 16, PH - 6))
                     cv2.rectangle(fr, (rx0, ry0), (rx1, ry1), col, 5, cv2.LINE_AA)
-                for _ in range(45):  # 1.5 s freeze
+                for _ in range(90):  # 3 s freeze
                     vw.write(fr)
         vw.release()
         cap.release()
